@@ -1,0 +1,1327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#05070c">
+    <meta name="description" content="HASSAN TOOLKIT - Pro Developer Suite">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+
+    <title>HASSAN TOOLKIT - PRO DEVELOPER SUITE</title>
+    <!-- FontAwesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts Collection -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@400;600;700&family=Orbitron:wght@500;700&family=Pacifico&family=Poppins:wght@400;600;700&family=Roboto:wght@400;500;700&family=Source+Code+Pro:wght@500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <!-- Intro Splash Screen -->
+    <div id="intro-screen">
+        <div class="logo-ring-container">
+            <div class="spinner-ring"></div>
+            <div class="spinner-ring-outer"></div>
+            <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" class="logo-img" alt="Logo">
+        </div>
+        <div class="intro-title">HASSAN TOOLKIT</div>
+        <div class="intro-sub">PRO TOOLS FOR DEVELOPERS</div>
+
+        <!-- FUTURISTIC MOBILE UPDATES TOGGLE -->
+        <div class="futuristic-toggle-container">
+            <div class="futuristic-toggle-header" onclick="toggleFuturisticUpdates()">
+                <span><i class="fa-solid fa-bolt-lightning"></i> LATEST UPDATE ADDED</span>
+                <i id="futuristic-toggle-icon" class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div id="futuristic-toggle-content" class="futuristic-toggle-body">
+                🚀 <strong>NEW UPDATES:</strong><br>
+                ✨ <em>Super Grok 1 Month Offer & Custom Color Palettes Added!</em>
+            </div>
+        </div>
+
+        <div class="cyan-glow-message">PLEASE FOLLOW OUR SOCIALS TO ACCESS TOOLKIT:</div>
+        <div class="intro-channels-box">
+            <a href="https://t.me/Hassan_1M_FF" target="_blank" class="intro-channel-btn btn-tg-1">
+                <span><i class="fa-brands fa-telegram"></i> HASSAN OFC</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+            <a href="https://t.me/hassanff01" target="_blank" class="intro-channel-btn btn-tg-2">
+                <span><i class="fa-brands fa-telegram"></i> HASSAN OFF 2</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+            <a href="https://tiktok.com/@maryo3211" target="_blank" class="intro-channel-btn btn-tt-1">
+                <span><i class="fa-brands fa-tiktok"></i> HASSAN TT OFC</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+            <a href="https://YouTube.com/@hassan-ff-1x" target="_blank" class="intro-channel-btn btn-yt-1">
+                <span><i class="fa-brands fa-youtube"></i> HASSAN YT OFC</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+            <a href="https://instagram.com/@end_hassan_ff" target="_blank" class="intro-channel-btn btn-ig-1">
+                <span><i class="fa-brands fa-instagram"></i> HASSAN IG OFC</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+            <a href="https://GitHub.com/hassan-ff-max" target="_blank" class="intro-channel-btn btn-gh-1">
+                <span><i class="fa-brands fa-github"></i> HASSAN GUT HUB OFC</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+            <a href="https://GitHub.com/hassan-ff-max-11" target="_blank" class="intro-channel-btn btn-gh-2">
+                <span><i class="fa-brands fa-github"></i> HASSAN GITHUB 2 OFC</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+            <a href="https://t.me/hassan1updates" target="_blank" class="intro-channel-btn btn-tg-1">
+                <span><i class="fa-brands fa-telegram"></i> Telegram Channel</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+            <a href="https://whatsapp.com/channel/0029VbDRJh789ine9bjCVF3m" target="_blank" class="intro-channel-btn btn-wa-3">
+                <span><i class="fa-brands fa-whatsapp"></i> WhatsApp Channel</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+            <!-- NEW WHATSAPP CHANNELS IN POP-UP -->
+            <a href="https://whatsapp.com/channel/0029VbDuHz8JJhzb8zf92C1H" target="_blank" class="intro-channel-btn btn-wa-3">
+                <span><i class="fa-brands fa-whatsapp"></i> MY DEVELOPMENTS UPDATES</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+            <a href="https://whatsapp.com/channel/0029VbE1NH99Bb65S8oOnS47" target="_blank" class="intro-channel-btn btn-wa-3">
+                <span><i class="fa-brands fa-whatsapp"></i> ALL SOURCE CODES</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+        </div>
+        <button class="btn-close-intro" onclick="closeIntroScreen()">CONTINUE TO TOOLKIT <i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <header>
+            <div class="header-brand">
+                <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" class="header-logo" alt="Logo">
+                <div class="header-title">HASSAN TOOLKIT</div>
+            </div>
+            <div class="header-icons">
+                <div class="saved-btn-wrapper" onclick="toggleFavorites()" title="Favorites">
+                    <i class="fa-solid fa-star"></i>
+                    <span>Saved</span>
+                    <div id="saved-badge" class="saved-dot-badge"></div>
+                </div>
+                <!-- MULTI-STATE THEME TOGGLE (MOON / SUN) -->
+                <i id="theme-toggle" class="fa-solid fa-moon" onclick="toggleMultiTheme()" title="Toggle Theme Modes"></i>
+                <i class="fa-solid fa-ellipsis-vertical" onclick="toggle3DotsModal()" title="More Options" style="padding-left: 5px;"></i>
+            </div>
+        </header>
+
+        <!-- Favorites Dropdown -->
+        <div id="fav-dropdown" class="fav-modal">
+            <div class="notif-header">
+                <span>My Favorite Tools</span>
+                <i class="fa-solid fa-xmark" style="cursor:pointer;" onclick="toggleFavorites()"></i>
+            </div>
+            <div id="fav-list"></div>
+        </div>
+
+        <!-- Hero Section -->
+        <div class="hero-section">
+            <div class="logo-ring-container hero-logo-box">
+                <div class="spinner-ring"></div>
+                <div class="spinner-ring-outer"></div>
+                <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" class="logo-img" alt="Logo">
+            </div>
+            <!-- Main Title with Human Handwriting Style Animation -->
+            <div class="main-title" id="typewriter-title">HASSAN FF</div>
+            <div class="main-subtitle">PRO TOOLS FOR DEVELOPERS</div>
+            
+            <div class="live-stats-bar">
+                <div class="stat-pill"><i class="fa-solid fa-toolbox"></i> Total Tools: <span id="total-tools-count">0</span></div>
+            </div>
+        </div>
+
+        <!-- Live Search Box -->
+        <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="tool-search-input" placeholder="Search tools...">
+        </div>
+
+        <!-- All Tools Grid Container -->
+        <div class="tools-grid">
+
+            <!-- SUPER GROK 1 MONTH CARD (TOP) -->
+            <div class="tool-card" data-id="super-grok-1-month">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'SUPER GROK 1 MONTH', 'supergrok-modal')"></i>
+                    <div class="double-logo-banner">
+                        <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="My Logo">
+                        <span>X</span>
+                        <img src="https://i.ibb.co/FLHyTnCt/IMG-20261111-WA0033.jpg" alt="Other Picture">
+                    </div>
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">SUPER GROK 1 MONTH</div>
+                        <span class="badge-new badge-grok">GROK PRO</span>
+                        <div class="tool-desc">Go and active GROK 1 month free by this messege</div>
+                    </div>
+                    <button class="btn-launch btn-grok" onclick="openModal('supergrok-modal')"><i class="fa-solid fa-bolt"></i> GET GROK PRO</button>
+                </div>
+            </div>
+
+            <!-- CODE EXTRACTOR -->
+            <div class="tool-card" data-id="code-extractor">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'CODE EXTRACTOR', 'https://hassan-host-top.vercel.app/?site=hassan-code-extractor-v1', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">CODE EXTRACTOR</div>
+                        <span class="badge-new badge-vip">EXTRACTOR</span>
+                        <div class="tool-desc">Extract source codes from website links easily.</div>
+                        <div class="link-status" data-url="https://hassan-host-top.vercel.app/?site=hassan-code-extractor-v1"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://hassan-host-top.vercel.app/?site=hassan-code-extractor-v1" target="_blank" class="btn-launch btn-git"><i class="fa-solid fa-code"></i> Open Extractor</a>
+                </div>
+            </div>
+
+            <!-- ALL SOCIAL MEDIA APPEAL GENERATOR -->
+            <div class="tool-card" data-id="all-social-appeal-generator">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'ALL SOCIAL MEDIA APPEAL GENERATOR', 'https://hassan-allplatform-appeal-geberator.vercel.app', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">ALL SOCIAL MEDIA APPEAL GENERATOR</div>
+                        <span class="badge-new badge-tt">APPEAL</span>
+                        <div class="tool-desc">Generate official appeals for social media platforms.</div>
+                        <div class="link-status" data-url="https://hassan-allplatform-appeal-geberator.vercel.app"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://hassan-allplatform-appeal-geberator.vercel.app" target="_blank" class="btn-launch btn-tt"><i class="fa-solid fa-file-lines"></i> Open Generator</a>
+                </div>
+            </div>
+
+            <!-- HASSAN ALL SOCIAL MEDIA'S DOWNLOADER -->
+            <div class="tool-card" data-id="hassan-all-social-downloader">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'HASSAN ALL SOCIAL MEDIA\\'S DOWNLOADER', 'https://hassan-downloader-v1.vercel.app', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">HASSAN ALL SOCIAL MEDIA'S DOWNLOADER</div>
+                        <span class="badge-new badge-tt">DOWNLOADER</span>
+                        <div class="tool-desc">Download videos and media from all social media platforms easily.</div>
+                        <div class="link-status" data-url="https://hassan-downloader-v1.vercel.app"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://hassan-downloader-v1.vercel.app" target="_blank" class="btn-launch btn-tt"><i class="fa-solid fa-download"></i> Open Downloader</a>
+                </div>
+            </div>
+
+            <!-- HASSAN LINK LOCKER -->
+            <div class="tool-card" data-id="hassan-link-locker">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'HASSAN LINK LOCKER', 'https://hassan-locker.vercel.app', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">HASSAN LINK LOCKER</div>
+                        <span class="badge-new badge-vip">LOCKER</span>
+                        <div class="tool-desc">Secure and lock your important links with professional tools.</div>
+                        <div class="link-status" data-url="https://hassan-locker.vercel.app"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://hassan-locker.vercel.app" target="_blank" class="btn-launch btn-git"><i class="fa-solid fa-lock"></i> Open Locker</a>
+                </div>
+            </div>
+
+            <!-- HASSAN HOSTING 2 -->
+            <div class="tool-card" data-id="hassan-hosting-2-tool">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'HASSAN HOSTING 2', 'https://hassan-host-free.vercel.app', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">HASSAN HOSTING 2</div>
+                        <span class="badge-new badge-vip">HOSTING</span>
+                        <div class="tool-desc">this is my second hosting website</div>
+                        <div class="link-status" data-url="https://hassan-host-free.vercel.app"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://hassan-host-free.vercel.app" target="_blank" class="btn-launch btn-git"><i class="fa-solid fa-server"></i> Open Site</a>
+                </div>
+            </div>
+
+            <!-- LIVE TV -->
+            <div class="tool-card" data-id="live-tv-tool">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'LIVE TV', 'https://hassan-host-top.vercel.app/?site=hassan-live-tv-channels', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">LIVE TV</div>
+                        <span class="badge-new badge-yt">STREAMING</span>
+                        <div class="tool-desc">Click on Live button to open live tv website</div>
+                        <div class="link-status" data-url="https://hassan-host-top.vercel.app/?site=hassan-live-tv-channels"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://hassan-host-top.vercel.app/?site=hassan-live-tv-channels" target="_blank" class="btn-launch btn-yt"><i class="fa-solid fa-tv"></i> Live</a>
+                </div>
+            </div>
+
+            <!-- OLD LIVE TV -->
+            <div class="tool-card" data-id="old-live-tv-tool">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'OLD LIVE TV', 'https://hassan-host-top.vercel.app/?site=hassan-live-tv-channels', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">OLD LIVE TV</div>
+                        <span class="badge-new badge-tt">ARCHIVE</span>
+                        <div class="tool-desc">this is my 1st tv channel website link If want so visit here</div>
+                        <div class="link-status" data-url="https://hassan-host-top.vercel.app/?site=hassan-live-tv-channels"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://hassan-host-top.vercel.app/?site=hassan-live-tv-channels" target="_blank" class="btn-launch btn-tt"><i class="fa-solid fa-tv"></i> Open Site</a>
+                </div>
+            </div>
+
+            <!-- AFZAAL HOSTING -->
+            <div class="tool-card" data-id="afzaal-hosting-tool">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'AFZAAL HOSTING', 'https://afzaal-host-top.vercel.app', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">AFZAAL HOSTING</div>
+                        <span class="badge-new badge-apk">FRIEND HOST</span>
+                        <div class="tool-desc">This is my friend's hosting website go and visit here</div>
+                        <div class="link-status" data-url="https://afzaal-host-top.vercel.app"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://afzaal-host-top.vercel.app" target="_blank" class="btn-launch btn-apk"><i class="fa-solid fa-server"></i> Open Site</a>
+                </div>
+            </div>
+
+            <!-- HASSAN HOSTING -->
+            <div class="tool-card" data-id="hassan-hosting-tool">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'HASSAN HOSTING', 'https://hassan-host-top.vercel.app', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">HASSAN HOSTING</div>
+                        <span class="badge-new badge-vip">HOSTING</span>
+                        <div class="tool-desc">HASSAN HOSTING SERVICES FOR DEVELOPERS 🌐</div>
+                        <div class="link-status" data-url="https://hassan-host-top.vercel.app"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://hassan-host-top.vercel.app" target="_blank" class="btn-launch btn-git"><i class="fa-solid fa-server"></i> Open Site</a>
+                </div>
+            </div>
+
+            <!-- TikTok DL -->
+            <div class="tool-card" data-id="tt-tool">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'TikTok DL', 'tt-modal')"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">TikTok DL</div>
+                        <span class="badge-new badge-tt">NEW UPDATED</span>
+                        <div class="tool-desc">TikTok Downloader: Thumbnail Preview, No-WM, WM & MP3 Audio.</div>
+                    </div>
+                    <button class="btn-launch btn-tt" onclick="openModal('tt-modal')"><i class="fa-solid fa-rocket"></i> Launch</button>
+                </div>
+            </div>
+
+            <!-- 2D STICKMAN -->
+            <div class="tool-card" data-id="stickman-tool">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, '2D STICKMAN', 'https://whatsapp.com/channel/0029VbDkvF14NVicAJtGYV0d/186', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">2D STICKMAN</div>
+                        <span class="badge-new badge-stickman">PROMPT</span>
+                        <div class="tool-desc" style="color: #666; font-size: 9.5px;">2D STICKMAN ANIMATED HISTORY MASTER PROMPT</div>
+                    </div>
+                    <a href="https://whatsapp.com/channel/0029VbDkvF14NVicAJtGYV0d/186" target="_blank" class="btn-launch btn-stickman"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open</a>
+                </div>
+            </div>
+
+            <!-- TIKTOK VIDEO DOWNLOADER APK -->
+            <div class="tool-card" data-id="apk-1">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'TIKTOK VIDEO DOWNLOADER', 'https://www.mediafire.com/file/dq04mjdnf6jv0c3/TikTok_%2528MOD%2529_BY_HASSAN.apk/file', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">TIKTOK VIDEO DOWNLOADER</div>
+                        <span class="badge-new badge-apk">APK</span>
+                        <div class="tool-desc">HASSAN TIKTOK VIDEO DOWNLOADER FOR ALL</div>
+                        <div class="link-status" data-url="https://www.mediafire.com/file/dq04mjdnf6jv0c3/TikTok_%2528MOD%2529_BY_HASSAN.apk/file"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://www.mediafire.com/file/dq04mjdnf6jv0c3/TikTok_%2528MOD%2529_BY_HASSAN.apk/file" target="_blank" class="btn-launch btn-apk"><i class="fa-solid fa-download"></i> Download</a>
+                </div>
+            </div>
+
+            <!-- You cut Premium -->
+            <div class="tool-card" data-id="apk-2">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'You cut Premium', 'https://www.mediafire.com/file/m2pn78stkkraf0i/YouCut_%2528Premium%2529_BY_HASSAN.apk/file', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">You cut Premium</div>
+                        <span class="badge-new badge-apk">APK</span>
+                        <div class="tool-desc">You cut Premium By HASSAN FF FOR ALL</div>
+                        <div class="link-status" data-url="https://www.mediafire.com/file/m2pn78stkkraf0i/YouCut_%2528Premium%2529_BY_HASSAN.apk/file"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://www.mediafire.com/file/m2pn78stkkraf0i/YouCut_%2528Premium%2529_BY_HASSAN.apk/file" target="_blank" class="btn-launch btn-apk"><i class="fa-solid fa-download"></i> Download</a>
+                </div>
+            </div>
+
+            <!-- TikTok MOD -->
+            <div class="tool-card" data-id="apk-3">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'TikTok MOD', 'https://www.mediafire.com/file/dq04mjdnf6jv0c3/TikTok_%2528MOD%2529_BY_HASSAN.apk/file', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">TikTok MOD</div>
+                        <span class="badge-new badge-apk">APK</span>
+                        <div class="tool-desc">TikTok MOD By HASSAN FF FOR ALL</div>
+                        <div class="link-status" data-url="https://www.mediafire.com/file/dq04mjdnf6jv0c3/TikTok_%2528MOD%2529_BY_HASSAN.apk/file"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://www.mediafire.com/file/dq04mjdnf6jv0c3/TikTok_%2528MOD%2529_BY_HASSAN.apk/file" target="_blank" class="btn-launch btn-apk"><i class="fa-solid fa-download"></i> Download</a>
+                </div>
+            </div>
+
+            <!-- Image 2 Link -->
+            <div class="tool-card" data-id="apk-4">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'Image 2 Link', 'https://www.mediafire.com/file/4ekriu7nwibdsxd/HASSAN_IMAGE_2_LINK.apk/file', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">Image 2 Link</div>
+                        <span class="badge-new badge-apk">APK</span>
+                        <div class="tool-desc">Image To Link By HASSAN FF FOR ALL</div>
+                        <div class="link-status" data-url="https://www.mediafire.com/file/4ekriu7nwibdsxd/HASSAN_IMAGE_2_LINK.apk/file"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://www.mediafire.com/file/4ekriu7nwibdsxd/HASSAN_IMAGE_2_LINK.apk/file" target="_blank" class="btn-launch btn-apk"><i class="fa-solid fa-download"></i> Download</a>
+                </div>
+            </div>
+
+            <!-- Inshot MOD -->
+            <div class="tool-card" data-id="apk-5">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'Inshot MOD', 'https://www.mediafire.com/file/f8umuuyo379n0nq/InShot_%2528Patched%2529_BY_HASSAN.apk/file', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">Inshot MOD</div>
+                        <span class="badge-new badge-apk">APK</span>
+                        <div class="tool-desc">Inshot MOD By HASSAN FF FOR ALL</div>
+                        <div class="link-status" data-url="https://www.mediafire.com/file/f8umuuyo379n0nq/InShot_%2528Patched%2529_BY_HASSAN.apk/file"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://www.mediafire.com/file/f8umuuyo379n0nq/InShot_%2528Patched%2529_BY_HASSAN.apk/file" target="_blank" class="btn-launch btn-apk"><i class="fa-solid fa-download"></i> Download</a>
+                </div>
+            </div>
+
+            <!-- FREE FAKE NUMBERS -->
+            <div class="tool-card" data-id="fake-num-tool">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'FREE FAKE NUMBERS', 'https://wa.me/+923372938160', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">FREE FAKE NUMBERS</div>
+                        <span class="badge-new badge-vip">VIP</span>
+                        <div class="tool-desc">FREE FAKE NUMBERS BY HASSAN FF FOR ALL</div>
+                        <div class="link-status" data-url="https://wa.me/+923372938160"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://wa.me/+923372938160" target="_blank" class="btn-launch btn-git"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open</a>
+                </div>
+            </div>
+
+            <!-- PINTEREST VIDEO DOWNLOADER -->
+            <div class="tool-card" data-id="pinterest-tool">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'PINTEREST VIDEO DOWNLOADER', 'https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://klickpin.com/en4&ved=2ahUKEwjDi4-Z_7eXAxX0RlcBHW9AEkMQFnoECA8QAQ&sqi=2&usg=AOvVaw1oPokL0eIK_KzF7T4IwWBl', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">PINTEREST VIDEO DOWNLOADER</div>
+                        <span class="badge-new badge-yt">WEB</span>
+                        <div class="tool-desc">DOWNLOAD ANY PINTEREST VIDEO BY THIS WEBSITE</div>
+                        <div class="link-status" data-url="https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://klickpin.com/en4&ved=2ahUKEwjDi4-Z_7eXAxX0RlcBHW9AEkMQFnoECA8QAQ&sqi=2&usg=AOvVaw1oPokL0eIK_KzF7T4IwWBl"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://klickpin.com/en4&ved=2ahUKEwjDi4-Z_7eXAxX0RlcBHW9AEkMQFnoECA8QAQ&sqi=2&usg=AOvVaw1oPokL0eIK_KzF7T4IwWBl" target="_blank" class="btn-launch btn-yt"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open</a>
+                </div>
+            </div>
+
+            <!-- WA CHANNEL REACTS -->
+            <div class="tool-card" data-id="wa-reacts-tool">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'WA CHANNEL REACTS', 'https://asitha.top/login?ref=jadukeid5324', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">WA CHANNEL REACTS</div>
+                        <span class="badge-new badge-tt">WA</span>
+                        <div class="tool-desc">WHATSAPP CHANNELS FREE UNLIMITED REACTS BY HASSAN FF</div>
+                        <div class="link-status" data-url="https://asitha.top/login?ref=jadukeid5324"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://asitha.top/login?ref=jadukeid5324" target="_blank" class="btn-launch btn-tt"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open</a>
+                </div>
+            </div>
+
+            <!-- PRO BOY FREE HOSTING -->
+            <div class="tool-card" data-id="pro-host-tool">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'PRO BOY FREE HOSTING', 'https://pro-hostify.free.nf', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">PRO BOY FREE HOSTING</div>
+                        <span class="badge-new badge-vip">HOST</span>
+                        <div class="tool-desc">HOST YOUR CODES CONVERT INTO RESPONSIVE WEBSITE 🔗</div>
+                        <div class="link-status" data-url="https://pro-hostify.free.nf"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://pro-hostify.free.nf" target="_blank" class="btn-launch btn-git"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open</a>
+                </div>
+            </div>
+
+            <!-- HASSAN VIRAL TOOLKIT -->
+            <div class="tool-card" data-id="viral-toolkit-tool">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'HASSAN VIRAL TOOLKIT', 'https://toolkit.page.gd/t/hassan-2nd-toolkit', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">HASSAN VIRAL TOOLKIT</div>
+                        <span class="badge-new badge-stickman">TOOLKIT</span>
+                        <div class="tool-desc">MY OFFICIAL VIRAL TOOLKIT FOR ALL FREE 😊</div>
+                        <div class="link-status" data-url="https://toolkit.page.gd/t/hassan-2nd-toolkit"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://toolkit.page.gd/t/hassan-2nd-toolkit" target="_blank" class="btn-launch btn-stickman"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open</a>
+                </div>
+            </div>
+
+            <!-- CAPCUT PRO -->
+            <div class="tool-card" data-id="capcut-pro-tool">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'CAPCUT PRO', 'https://www.mediafire.com/file/znuxt70otip24cv/CapCut_Ultra_Fixed_Versation.apk/file', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">CAPCUT PRO</div>
+                        <span class="badge-new badge-apk">APK</span>
+                        <div class="tool-desc">ALL ERROR FIXED ✅ NO VPN NEED 🚫 ALL PRO ACTIVE 💎</div>
+                        <div class="link-status" data-url="https://www.mediafire.com/file/znuxt70otip24cv/CapCut_Ultra_Fixed_Versation.apk/file"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://www.mediafire.com/file/znuxt70otip24cv/CapCut_Ultra_Fixed_Versation.apk/file" target="_blank" class="btn-launch btn-apk"><i class="fa-solid fa-download"></i> Download</a>
+                </div>
+            </div>
+
+            <!-- Alyan Automation Batch 1 -->
+            <div class="tool-card" data-id="alyan-auto">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'Alyan Automation Batch 1', 'https://drive.google.com/drive/folders/1YE5zoXx6msybhBdeClY78hKZGXl0x7jz', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">Alyan Automation Batch 1</div>
+                        <span class="badge-new badge-course">COURSE</span>
+                        <div class="tool-desc">Alyan Automation Batch 1 drive folder learning materials.</div>
+                        <div class="link-status" data-url="https://drive.google.com/drive/folders/1YE5zoXx6msybhBdeClY78hKZGXl0x7jz"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://drive.google.com/drive/folders/1YE5zoXx6msybhBdeClY78hKZGXl0x7jz" target="_blank" class="btn-launch btn-git"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open Drive</a>
+                </div>
+            </div>
+
+            <!-- YouTube Masterclass -->
+            <div class="tool-card" data-id="yt-masterclass">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'YouTube Masterclass', 'https://drive.google.com/drive/folders/1S8-o15EYNW_JFMUzIqrQCTaTvRmhsC-1', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">YouTube Masterclass</div>
+                        <span class="badge-new badge-yt">MASTERCLASS</span>
+                        <div class="tool-desc">Master YouTube growth, editing, and content strategy.</div>
+                        <div class="link-status" data-url="https://drive.google.com/drive/folders/1S8-o15EYNW_JFMUzIqrQCTaTvRmhsC-1"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://drive.google.com/drive/folders/1S8-o15EYNW_JFMUzIqrQCTaTvRmhsC-1" target="_blank" class="btn-launch btn-yt"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open Drive</a>
+                </div>
+            </div>
+
+            <!-- YouTube Empire Builder -->
+            <div class="tool-card" data-id="yt-empire">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'YouTube Empire Builder', 'https://drive.google.com/drive/folders/1sQNtzO5ALtkFqgZZ0M4wejmE-zHX3qN0', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">YouTube Empire Builder</div>
+                        <span class="badge-new badge-yt">EMPIRE</span>
+                        <div class="tool-desc">Build and scale your YouTube empire successfully.</div>
+                        <div class="link-status" data-url="https://drive.google.com/drive/folders/1sQNtzO5ALtkFqgZZ0M4wejmE-zHX3qN0"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://drive.google.com/drive/folders/1sQNtzO5ALtkFqgZZ0M4wejmE-zHX3qN0" target="_blank" class="btn-launch btn-yt"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open Drive</a>
+                </div>
+            </div>
+
+            <!-- Cybersecurity Complete Course -->
+            <div class="tool-card" data-id="cyber-sec">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'Cybersecurity Complete Course', 'https://drive.google.com/drive/folders/1RPN2wBIajy7HuSU_FOgL5vA4dIrkgZnA', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title" style="font-size: 11px;">Cybersecurity Complete Course</div>
+                        <span class="badge-new badge-vip">SECURITY</span>
+                        <div class="tool-desc">Complete cybersecurity learning course drive package.</div>
+                        <div class="link-status" data-url="https://drive.google.com/drive/folders/1RPN2wBIajy7HuSU_FOgL5vA4dIrkgZnA"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://drive.google.com/drive/folders/1RPN2wBIajy7HuSU_FOgL5vA4dIrkgZnA" target="_blank" class="btn-launch btn-git"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open Drive</a>
+                </div>
+            </div>
+
+            <!-- 1-40+ Courses -->
+            <div class="tool-card" data-id="courses-40">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, '1-40+ Courses', 'https://drive.google.com/drive/folders/1PWwB7ax0SO-Y_H4j2plt6juOtcEgc9EY', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">1-40+ Courses</div>
+                        <span class="badge-new badge-course">BUNDLE</span>
+                        <div class="tool-desc">Over 40+ professional courses collection.</div>
+                        <div class="link-status" data-url="https://drive.google.com/drive/folders/1PWwB7ax0SO-Y_H4j2plt6juOtcEgc9EY"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://drive.google.com/drive/folders/1PWwB7ax0SO-Y_H4j2plt6juOtcEgc9EY" target="_blank" class="btn-launch btn-git"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open Drive</a>
+                </div>
+            </div>
+
+            <!-- 5TB Data -->
+            <div class="tool-card" data-id="data-5tb">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, '5TB Data', 'https://drive.google.com/drive/folders/1tnZ2v3HhrMzaD0mQ8SNDJ7X8O1mOA-j2', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">5TB Data</div>
+                        <span class="badge-new badge-apk">DATA</span>
+                        <div class="tool-desc">Massive 5TB valuable digital data and assets.</div>
+                        <div class="link-status" data-url="https://drive.google.com/drive/folders/1tnZ2v3HhrMzaD0mQ8SNDJ7X8O1mOA-j2"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://drive.google.com/drive/folders/1tnZ2v3HhrMzaD0mQ8SNDJ7X8O1mOA-j2" target="_blank" class="btn-launch btn-apk"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open Drive</a>
+                </div>
+            </div>
+
+            <!-- 15 Million Digital Products -->
+            <div class="tool-card" data-id="products-15m">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, '15 Million Digital Products', 'https://drive.google.com/drive/folders/1YWdpEKFGyIclbXIhJ0pCiCkEAbZqt-T4', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title" style="font-size: 11px;">15 Million Digital Products</div>
+                        <span class="badge-new badge-stickman">PRODUCTS</span>
+                        <div class="tool-desc">Huge bundle of 15 million digital assets.</div>
+                        <div class="link-status" data-url="https://drive.google.com/drive/folders/1YWdpEKFGyIclbXIhJ0pCiCkEAbZqt-T4"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://drive.google.com/drive/folders/1YWdpEKFGyIclbXIhJ0pCiCkEAbZqt-T4" target="_blank" class="btn-launch btn-stickman"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open Drive</a>
+                </div>
+            </div>
+
+            <!-- 200TB Data -->
+            <div class="tool-card" data-id="data-200tb">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, '200TB Data', 'https://drive.google.com/drive/folders/1vxqMqhBwDvYzx6C3vRbLCJKaJqqasT8P', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">200TB Data</div>
+                        <span class="badge-new badge-vip">MEGA DATA</span>
+                        <div class="tool-desc">Ultimate 200TB ultra data collection drive folder.</div>
+                        <div class="link-status" data-url="https://drive.google.com/drive/folders/1vxqMqhBwDvYzx6C3vRbLCJKaJqqasT8P"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://drive.google.com/drive/folders/1vxqMqhBwDvYzx6C3vRbLCJKaJqqasT8P" target="_blank" class="btn-launch btn-git"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open Drive</a>
+                </div>
+            </div>
+
+            <!-- 1000 Ai Stories Reels Bundle -->
+            <div class="tool-card" data-id="ai-stories-reels">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, '1000 Ai Stories Reels Bundle', 'https://drive.google.com/drive/folders/1mD1wqiYlauGplszIbl19uSI7G8MC4EXX', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title" style="font-size: 11px;">1000 Ai Stories Reels Bundle</div>
+                        <span class="badge-new badge-stickman">AI BUNDLE</span>
+                        <div class="tool-desc">1000 AI generated stories reels bundle for viral growth.</div>
+                        <div class="link-status" data-url="https://drive.google.com/drive/folders/1mD1wqiYlauGplszIbl19uSI7G8MC4EXX"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://drive.google.com/drive/folders/1mD1wqiYlauGplszIbl19uSI7G8MC4EXX" target="_blank" class="btn-launch btn-stickman"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open Drive</a>
+                </div>
+            </div>
+
+            <!-- RESOURCE TOOL 1 -->
+            <div class="tool-card" data-id="new-tool-1">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'VIDEO EDITING RESOURCES', 'https://drive.google.com/drive/folders/195yGFgnx4N363Q56qRlkQzzK98Mhh0i5', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">VIDEO EDITING RESOURCES</div>
+                        <span class="badge-new badge-vip">3D EMOJI</span>
+                        <div class="tool-desc">YOU GOT 3D EMOJI FOR YOU EDITING BY HASSAN FF</div>
+                        <div class="link-status" data-url="https://drive.google.com/drive/folders/195yGFgnx4N363Q56qRlkQzzK98Mhh0i5"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://drive.google.com/drive/folders/195yGFgnx4N363Q56qRlkQzzK98Mhh0i5" target="_blank" class="btn-launch btn-git"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open</a>
+                </div>
+            </div>
+
+            <!-- RESOURCE TOOL 2 -->
+            <div class="tool-card" data-id="new-tool-2">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'MOTIVATION 3D MASTER PROMPT', 'https://docs.google.com/document/d/1csBVB5_hr_A9a9-mtKXuQnBqHwrv4R6USBC-EwoUgus/edit?usp=drive_link', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">MOTIVATION 3D MASTER PROMPT</div>
+                        <span class="badge-new badge-stickman">PROMPT</span>
+                        <div class="tool-desc">CREATE THE MOTIVATION 3D MASTER VIDEO BY THIS PROMPT</div>
+                        <div class="link-status" data-url="https://docs.google.com/document/d/1csBVB5_hr_A9a9-mtKXuQnBqHwrv4R6USBC-EwoUgus/edit?usp=drive_link"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://docs.google.com/document/d/1csBVB5_hr_A9a9-mtKXuQnBqHwrv4R6USBC-EwoUgus/edit?usp=drive_link" target="_blank" class="btn-launch btn-stickman"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open</a>
+                </div>
+            </div>
+
+            <!-- RESOURCE TOOL 3 -->
+            <div class="tool-card" data-id="new-tool-3">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, '100 IMAGE PERSPECTIVE & CAMERA SHORTCODE BUNDLE', 'https://drive.google.com/file/d/1Mb7KIzJi0iYnaGGCX47RODZ2p_DVLbZr/view?usp=drive_link', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title" style="font-size: 11px;">100 IMAGE PERSPECTIVE BUNDLE</div>
+                        <span class="badge-new badge-yt">BUNDLE</span>
+                        <div class="tool-desc">100 CAMERA PERSPECTIVE & SHORTCODES ✅ DIFFERENT ANGLES ✅</div>
+                        <div class="link-status" data-url="https://drive.google.com/file/d/1Mb7KIzJi0iYnaGGCX47RODZ2p_DVLbZr/view?usp=drive_link"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://drive.google.com/file/d/1Mb7KIzJi0iYnaGGCX47RODZ2p_DVLbZr/view?usp=drive_link" target="_blank" class="btn-launch btn-yt"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open</a>
+                </div>
+            </div>
+
+            <!-- RESOURCE TOOL 4 -->
+            <div class="tool-card" data-id="new-tool-4">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'VIDEO EDITING BUNDLE', 'https://drive.google.com/drive/folders/1kZxX4_nQ7MswF8uLyZj3VZihBj4iWKQN?usp=drive_link', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">VIDEO EDITING BUNDLE</div>
+                        <span class="badge-new badge-tt">RESOURCES</span>
+                        <div class="tool-desc">GOT VIDEO EDITING BUNDLE BY CLICKING ON 👇 BUTTON</div>
+                        <div class="link-status" data-url="https://drive.google.com/drive/folders/1kZxX4_nQ7MswF8uLyZj3VZihBj4iWKQN?usp=drive_link"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://drive.google.com/drive/folders/1kZxX4_nQ7MswF8uLyZj3VZihBj4iWKQN?usp=drive_link" target="_blank" class="btn-launch btn-tt"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open 👇</a>
+                </div>
+            </div>
+
+            <!-- RESOURCE TOOL 5 -->
+            <div class="tool-card" data-id="new-tool-5">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'TINY POODLE VS INTERACTIVE TOY', 'https://docs.google.com/document/d/1D_tSHS0XNI1Tc6h6nL5NUS3-o5dwQOymCQxaw_7zoAM/edit?usp=drive_link', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title" style="font-size: 11px;">TINY POODLE VS INTERACTIVE TOY</div>
+                        <span class="badge-new badge-stickman">PROMPT</span>
+                        <div class="tool-desc">GOT FULL PROMPT OF POODLE VS INTERACTIVE</div>
+                        <div class="link-status" data-url="https://docs.google.com/document/d/1D_tSHS0XNI1Tc6h6nL5NUS3-o5dwQOymCQxaw_7zoAM/edit?usp=drive_link"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://docs.google.com/document/d/1D_tSHS0XNI1Tc6h6nL5NUS3-o5dwQOymCQxaw_7zoAM/edit?usp=drive_link" target="_blank" class="btn-launch btn-stickman"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open</a>
+                </div>
+            </div>
+
+            <!-- RESOURCE TOOL 6 -->
+            <div class="tool-card" data-id="new-tool-6">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'PUNCH HOLE TRANSECTION', 'https://drive.google.com/drive/folders/16Jr3qFv9TiI5tmVzaACYrnU2TQJQ2PA0', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">PUNCH HOLE TRANSECTION</div>
+                        <span class="badge-new badge-vip">RESOURCES</span>
+                        <div class="tool-desc">MAKE A PUNCH HOLE (THE AFTER EFFECT) FIR EDITING</div>
+                        <div class="link-status" data-url="https://drive.google.com/drive/folders/16Jr3qFv9TiI5tmVzaACYrnU2TQJQ2PA0"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://drive.google.com/drive/folders/16Jr3qFv9TiI5tmVzaACYrnU2TQJQ2PA0" target="_blank" class="btn-launch btn-git"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open</a>
+                </div>
+            </div>
+
+            <!-- RESOURCE TOOL 7 -->
+            <div class="tool-card" data-id="new-tool-7">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'SPECIAL FONTS BUNDLE', 'https://drive.google.com/drive/folders/1ln1jc8u7yAQ_3SPF9vdjujfn81pWSdJd', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">SPECIAL FONTS BUNDLE</div>
+                        <span class="badge-new badge-apk">RESOURCES</span>
+                        <div class="tool-desc">MAKE YOUR FONTS FROM DEFAULT TO CRAZY BY THIS BY HASSAN FF</div>
+                        <div class="link-status" data-url="https://drive.google.com/drive/folders/1ln1jc8u7yAQ_3SPF9vdjujfn81pWSdJd"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://drive.google.com/drive/folders/1ln1jc8u7yAQ_3SPF9vdjujfn81pWSdJd" target="_blank" class="btn-launch btn-apk"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open</a>
+                </div>
+            </div>
+
+            <!-- RESOURCE TOOL 8 -->
+            <div class="tool-card" data-id="new-tool-8">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'PAPER ASSETS', 'https://drive.google.com/drive/folders/16pVd97eGDbq-l0kBnXmJjWl1ZkGMhqpd', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">PAPER ASSETS</div>
+                        <span class="badge-new badge-vali">RESOURCES</span>
+                        <div class="tool-desc">PAPER ASSETS FOR EDITING HERE BY HASSAN FF</div>
+                        <div class="link-status" data-url="https://drive.google.com/drive/folders/16pVd97eGDbq-l0kBnXmJjWl1ZkGMhqpd"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://drive.google.com/drive/folders/16pVd97eGDbq-l0kBnXmJjWl1ZkGMhqpd" target="_blank" class="btn-launch btn-vali"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open</a>
+                </div>
+            </div>
+
+            <!-- HASSAN TIKTOK VIDEO DOWNLOADER -->
+            <div class="tool-card" data-id="hassan-ttvd-web">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'HASSAN TIKTOK VIDEO DOWNLOADER', 'https://hassan-ttvd.vercel.app/', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title" style="font-size: 11px;">HASSAN TIKTOK VIDEO DOWNLOADER</div>
+                        <span class="badge-new badge-tt">WEB TOOL</span>
+                        <div class="tool-desc">
+                            HERE MY NEW TIKTOK DOWNLOADER <span class="rgb-text">(BY HASSAN FF)</span>
+                        </div>
+                        <div class="link-status" data-url="https://hassan-ttvd.vercel.app/"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://hassan-ttvd.vercel.app/" target="_blank" class="btn-launch btn-tt"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open Site</a>
+                </div>
+            </div>
+
+            <!-- HASSAN ASITHA TUTORIAL -->
+            <div class="tool-card" data-id="hassan-asitha-tutorial">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'HASSAN ASITHA TUTORIAL', 'https://hassan-tutorial.vercel.app', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title" style="font-size: 11px;">HASSAN ASITHA TUTORIAL</div>
+                        <span class="badge-new badge-vip">TUTORIAL & REACTS</span>
+                        <div class="tool-desc">
+                            FREE OF COST REACTS AT <a href="https://asitha.top" target="_blank" style="color:#00f3ff; text-decoration:underline;">https://asitha.top</a> NO PAID THINGS INVOLVED
+                        </div>
+                        <div class="link-status" data-url="https://hassan-tutorial.vercel.app"><span style="color:var(--subtext-color);">Checking tutorial link...</span></div>
+                    </div>
+                    <a href="https://hassan-tutorial.vercel.app" target="_blank" class="btn-launch btn-git"><i class="fa-solid fa-graduation-cap"></i> Check Tutorial</a>
+                </div>
+            </div>
+
+            <!-- HASSAN PORTFOLIO -->
+            <div class="tool-card" data-id="hassan-portfolio">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'HASSAN PORTFOLIO', 'https://hassan-portfolio-v1-one.vercel.app', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">HASSAN PORTFOLIO</div>
+                        <span class="badge-new badge-stickman">PORTFOLIO</span>
+                        <div class="tool-desc">
+                            PERSONAL PORTFOLIO WEBSITE 🔗 BY <span class="rgb-text">HASSAN FF</span>
+                        </div>
+                        <div class="link-status" data-url="https://hassan-portfolio-v1-one.vercel.app"><span style="color:var(--subtext-color);">Checking portfolio link...</span></div>
+                    </div>
+                    <a href="https://hassan-portfolio-v1-one.vercel.app" target="_blank" class="btn-launch btn-stickman"><i class="fa-solid fa-globe"></i> Visit Portfolio</a>
+                </div>
+            </div>
+
+            <!-- SATISFYING CEMENT CRAFT PROMPT -->
+            <div class="tool-card" data-id="cement-craft-garden-prompt">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'SATISFYING CEMENT CRAFT & CUTE GARDEN DECOR TRANSFORMATION MASTER PROMPT', 'https://docs.google.com/document/d/17QKBAbfEwTkYI8TlUQ8_yrbpZVFQplXOSZIYRnX15q8/edit?usp=drive_link', true)"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title" style="font-size: 10.5px;">SATISFYING CEMENT CRAFT MASTER PROMPT</div>
+                        <span class="badge-new badge-stickman">MASTER PROMPT</span>
+                        <div class="tool-desc">Ready-to-use SATISFYING CEMENT CRAFT & CUTE GARDEN DECOR TRANSFORMATION MASTER PROMPT 🤯🔥</div>
+                        <div class="link-status" data-url="https://docs.google.com/document/d/17QKBAbfEwTkYI8TlUQ8_yrbpZVFQplXOSZIYRnX15q8/edit?usp=drive_link"><span style="color:var(--subtext-color);">Checking link...</span></div>
+                    </div>
+                    <a href="https://docs.google.com/document/d/17QKBAbfEwTkYI8TlUQ8_yrbpZVFQplXOSZIYRnX15q8/edit?usp=drive_link" target="_blank" class="btn-launch btn-stickman"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open Document</a>
+                </div>
+            </div>
+
+            <!-- GIT & YT INFO FETCHER -->
+            <div class="tool-card" data-id="git-yt-info-fetcher">
+                <div class="tool-banner">
+                    <div class="tool-banner-bg"></div>
+                    <i class="fa-regular fa-star star-icon" onclick="toggleFavorite(this, 'GIT & YT INFO FETCHER', 'hassanmods-modal')"></i>
+                    <img src="https://i.ibb.co/Ng9PdyMK/jawadmd.jpg" alt="Logo">
+                </div>
+                <div class="tool-content">
+                    <div>
+                        <div class="tool-title">GIT & YT INFO FETCHER</div>
+                        <span class="badge-new badge-vip">UPDATED HUB</span>
+                        <div class="tool-desc">
+                            Paste any GitHub username or Personal Access Token to fetch complete profile info and repositories.<br><br>
+                            Enter your YouTube vlog/video link to fetch videos.
+                        </div>
+                    </div>
+                    <button class="btn-launch btn-git" onclick="openModal('hassanmods-modal')"><i class="fa-solid fa-rocket"></i> Launch Fetcher</button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Connect Section -->
+        <div class="connect-section">
+            <div class="section-title">Connect With Us</div>
+            <div class="connect-grid">
+                <!-- NEW WHATSAPP CHANNELS AT THE LAST OF CONNECT SECTION -->
+                <a href="https://whatsapp.com/channel/0029VbDuHz8JJhzb8zf92C1H" target="_blank" class="connect-card">
+                    <div class="connect-left">
+                        <div class="connect-icon icon-wa"><i class="fa-brands fa-whatsapp"></i></div>
+                        <div class="connect-info"><h4>MY DEVELOPMENTS UPDATES</h4><p>WHATSAPP CHANNEL UPDATE</p></div>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square" style="color: var(--subtext-color);"></i>
+                </a>
+                <a href="https://whatsapp.com/channel/0029VbE1NH99Bb65S8oOnS47" target="_blank" class="connect-card">
+                    <div class="connect-left">
+                        <div class="connect-icon icon-wa"><i class="fa-brands fa-whatsapp"></i></div>
+                        <div class="connect-info"><h4>ALL SOURCE CODES</h4><p>WHATSAPP SOURCE CODES CHANNEL</p></div>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square" style="color: var(--subtext-color);"></i>
+                </a>
+
+                <a href="https://t.me/Hassan_1M_FF" target="_blank" class="connect-card">
+                    <div class="connect-left">
+                        <div class="connect-icon icon-tg"><i class="fa-brands fa-telegram"></i></div>
+                        <div class="connect-info"><h4>HASSAN OFC</h4><p>HASSAN OFC TELEGRAM</p></div>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square" style="color: var(--subtext-color);"></i>
+                </a>
+                <a href="https://t.me/hassanff01" target="_blank" class="connect-card">
+                    <div class="connect-left">
+                        <div class="connect-icon icon-tg"><i class="fa-brands fa-telegram"></i></div>
+                        <div class="connect-info"><h4>HASSAN OFF 2</h4><p>HASSAN OFF 2 TELEGRAM</p></div>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square" style="color: var(--subtext-color);"></i>
+                </a>
+                <a href="https://tiktok.com/@maryo3211" target="_blank" class="connect-card">
+                    <div class="connect-left">
+                        <div class="connect-icon icon-tt"><i class="fa-brands fa-tiktok"></i></div>
+                        <div class="connect-info"><h4>HASSAN TT OFC</h4><p>TIKTOK PROFILE</p></div>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square" style="color: var(--subtext-color);"></i>
+                </a>
+                <a href="https://YouTube.com/@hassan-ff-1x" target="_blank" class="connect-card">
+                    <div class="connect-left">
+                        <div class="connect-icon icon-yt"><i class="fa-brands fa-youtube"></i></div>
+                        <div class="connect-info"><h4>HASSAN YT OFC</h4><p>YOUTUBE CHANNEL</p></div>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square" style="color: var(--subtext-color);"></i>
+                </a>
+                <a href="https://instagram.com/@end_hassan_ff" target="_blank" class="connect-card">
+                    <div class="connect-left">
+                        <div class="connect-icon icon-ig"><i class="fa-brands fa-instagram"></i></div>
+                        <div class="connect-info"><h4>HASSAN IG OFC</h4><p>INSTAGRAM PROFILE</p></div>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square" style="color: var(--subtext-color);"></i>
+                </a>
+                <a href="https://GitHub.com/hassan-ff-max" target="_blank" class="connect-card">
+                    <div class="connect-left">
+                        <div class="connect-icon icon-gh"><i class="fa-brands fa-github"></i></div>
+                        <div class="connect-info"><h4>HASSAN GUT HUB OFC</h4><p>GITHUB PROFILE 1</p></div>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square" style="color: var(--subtext-color);"></i>
+                </a>
+                <a href="https://GitHub.com/hassan-ff-max-11" target="_blank" class="connect-card">
+                    <div class="connect-left">
+                        <div class="connect-icon icon-gh"><i class="fa-brands fa-github"></i></div>
+                        <div class="connect-info"><h4>HASSAN GITHUB 2 OFC</h4><p>GITHUB PROFILE 2</p></div>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square" style="color: var(--subtext-color);"></i>
+                </a>
+                <a href="https://wa.me/923294675242" target="_blank" class="connect-card">
+                    <div class="connect-left">
+                        <div class="connect-icon icon-wa"><i class="fa-brands fa-whatsapp"></i></div>
+                        <div class="connect-info"><h4>HASSAN WA OFC</h4><p>WHATSAPP CONTACT</p></div>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square" style="color: var(--subtext-color);"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- RIGHT CORNER FLOATING 3-LINES MENU -->
+    <div class="corner-menu-container">
+        <div class="corner-menu-btn" onclick="toggleCornerMenu()" title="Quick Menu">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        <div id="corner-menu-dropdown" class="corner-menu-dropdown">
+            <a href="https://whatsapp.com/channel/0029VbDuHz8JJhzb8zf92C1H" target="_blank" class="corner-menu-item">
+                <i class="fa-brands fa-whatsapp" style="color:#25D366; font-size:16px;"></i>
+                <span>DEVELOPMENTS UPDATES</span>
+            </a>
+            <a href="https://whatsapp.com/channel/0029VbE1NH99Bb65S8oOnS47" target="_blank" class="corner-menu-item">
+                <i class="fa-brands fa-whatsapp" style="color:#25D366; font-size:16px;"></i>
+                <span>SOURCE CODES CHANNEL</span>
+            </a>
+            <a href="https://wa.me/923294675242" target="_blank" class="corner-menu-item">
+                <i class="fa-brands fa-whatsapp" style="color:#25D366; font-size:16px;"></i>
+                <span>DEV WA NUM</span>
+            </a>
+            <a href="https://t.me/hassanff01" target="_blank" class="corner-menu-item">
+                <i class="fa-brands fa-telegram" style="color:#229ED9; font-size:16px;"></i>
+                <span>DEV TG ACC</span>
+            </a>
+            <div class="corner-menu-item" style="cursor:default; color:#ff7b00; justify-content:center;">
+                <i class="fa-solid fa-clock"></i>
+                <span>MORE TOOLS COMING SOON</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/923294675242" target="_blank" class="whatsapp-float"><i class="fa-brands fa-whatsapp"></i></a>
+
+    <!-- Custom Toast Notification Element -->
+    <div id="custom-toast">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toast-message">Success!</span>
+    </div>
+
+    <!-- ==========================================
+       MODALS FOR TOOLS & 3-DOTS MENU
+       ========================================== -->
+
+    <!-- Clean Modal Popup for 3-Dots Menu -->
+    <div id="dots-modal" class="dots-modal-overlay">
+        <div class="dots-modal-content">
+            <div class="dots-modal-header">
+                <span><i class="fa-solid fa-bars"></i> HASSAN MENU & SETTINGS</span>
+                <span class="dots-modal-close" onclick="toggle3DotsModal()">&times;</span>
+            </div>
+            
+            <!-- EXPANDED DYNAMIC FONT SELECTOR IN MENU -->
+            <div class="font-selector-wrapper">
+                <div class="font-selector-label">
+                    <i class="fa-solid fa-font"></i> Select Toolkit Font
+                </div>
+                <select id="font-family-select" class="font-select-dropdown" onchange="changeGlobalFont(this.value)">
+                    <option value="'Poppins', sans-serif">Poppins (Modern & Clean)</option>
+                    <option value="'Montserrat', sans-serif">Montserrat (Bold & Tech)</option>
+                    <option value="'Roboto', sans-serif">Roboto (Professional Standard)</option>
+                    <option value="'Orbitron', sans-serif">Orbitron (Futuristic Gaming)</option>
+                    <option value="'Source Code Pro', monospace">Source Code Pro (Coding Style)</option>
+                    <option value="'Pacifico', cursive">Pacifico (Fancy Script)</option>
+                    <option value="Georgia, 'Times New Roman', serif">Classic Serif</option>
+                    <option value="'Segoe UI', Tahoma, Geneva, sans-serif">System Default (Segoe UI)</option>
+                </select>
+            </div>
+
+            <!-- ACCENT COLOR PALETTE CUSTOMIZER -->
+            <div class="font-selector-wrapper">
+                <div class="font-selector-label">
+                    <i class="fa-solid fa-palette"></i> Accent Color Customizer
+                </div>
+                <div class="color-picker-grid">
+                    <div class="color-swatch" style="background: #00ffff;" onclick="setCustomAccentColor('#00ffff')" title="Cyan"></div>
+                    <div class="color-swatch" style="background: #ff7b00;" onclick="setCustomAccentColor('#ff7b00')" title="Orange"></div>
+                    <div class="color-swatch" style="background: #ffd700;" onclick="setCustomAccentColor('#ffd700')" title="Gold"></div>
+                    <div class="color-swatch" style="background: #ff0055;" onclick="setCustomAccentColor('#ff0055')" title="Neon Pink"></div>
+                    <div class="color-swatch" style="background: #00e6a8;" onclick="setCustomAccentColor('#00e6a8')" title="Mint Green"></div>
+                    <div class="color-swatch" style="background: #9d00ff;" onclick="setCustomAccentColor('#9d00ff')" title="Purple"></div>
+                    <div class="color-swatch" style="background: #0088ff;" onclick="setCustomAccentColor('#0088ff')" title="Electric Blue"></div>
+                    <div class="color-swatch" style="background: #ff3333;" onclick="setCustomAccentColor('#ff3333')" title="Bright Red"></div>
+                </div>
+            </div>
+
+            <div class="dots-menu-item" onclick="openModal('faq-modal'); toggle3DotsModal();">
+                <i class="fa-solid fa-circle-question" style="color:#ff7b00;"></i> FAQ & Help
+            </div>
+            <div class="dots-menu-item" onclick="openModal('about-modal'); toggle3DotsModal();">
+                <i class="fa-solid fa-circle-info" style="color:#00e6a8;"></i> About Hassan Toolkit
+            </div>
+            <a href="https://t.me/Hassan_1M_FF" target="_blank" class="dots-menu-item">
+                <i class="fa-brands fa-telegram" style="color:#229ED9;"></i> HASSAN OFC
+            </a>
+            <a href="https://whatsapp.com/channel/0029VbDRJh789ine9bjCVF3m" target="_blank" class="dots-menu-item">
+                <i class="fa-brands fa-whatsapp" style="color:#25D366;"></i> WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <!-- SUPER GROK 1 MONTH DEDICATED MODAL -->
+    <div id="supergrok-modal" class="modal">
+        <div class="terminal-window">
+            <div class="terminal-topbar">
+                <div class="terminal-dots"><div class="dot dot-red"></div><div class="dot dot-yellow"></div><div class="dot dot-green"></div></div>
+                <div class="terminal-path">~/hassan-toolkit/super-grok-pro</div>
+                <div class="terminal-close" onclick="closeModal('supergrok-modal')">&times;</div>
+            </div>
+            <div class="terminal-body">
+                <div class="terminal-logo-area">
+                    <div class="terminal-brand"><i class="fa-solid fa-bolt" style="color:#00f3ff;"></i> SUPER GROK PRO</div>
+                    <div class="terminal-subtitle">// 1 MONTH MEMBERSHIP GUIDE</div>
+                </div>
+                <div style="font-size: 11.5px; line-height: 1.6; color: #ddd; background: rgba(255,255,255,0.03); padding: 15px; border-radius: 10px; border: 1px solid var(--card-border);">
+                    🎁 <strong>SuperGrok — Get a 1-month free membership.</strong><br><br>
+                    📋 <strong>Steps:</strong><br>
+                    1. Prepare a new account that you haven't used before.<br>
+                    2. Use a US or Indian IP address.<br>
+                    3. Open the activation link: <a href="https://grok.com" target="_blank" style="color:#00f3ff; text-decoration:underline;">https://grok.com</a><br>
+                    4. Confirm that the "One Month Free" offer appears on the page.<br><br>
+                    If the link is invalid, you can participate in the MLH Builders Week event to obtain a new activation link:<br>
+                    <a href="https://events.mlh.com/events/14729-global-hack-week-builders-week" target="_blank" style="color:#ff7b00; text-decoration:underline;">https://events.mlh.com/events/14729-global-hack-week-builders-week</a><br><br>
+                    🚀 <em>Don't wait, hurry!</em>
+                </div>
+                <div style="margin-top: 15px;">
+                    <a href="https://grok.com" target="_blank" class="btn-terminal" style="text-align:center; text-decoration:none; display:block; margin-bottom: 8px;">
+                        <i class="fa-solid fa-globe"></i> Open Grok.com
+                    </a>
+                </div>
+                <div class="terminal-footer">powered by <span>hassan toolkit</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ADVANCED TIKTOK DL MODAL WITH 3 OPTIONS & THUMBNAIL -->
+    <div id="tt-modal" class="modal">
+        <div class="terminal-window">
+            <div class="terminal-topbar">
+                <div class="terminal-dots"><div class="dot dot-red"></div><div class="dot dot-yellow"></div><div class="dot dot-green"></div></div>
+                <div class="terminal-path">~/hassan-toolkit/tiktok-downloader</div>
+                <div class="terminal-close" onclick="closeModal('tt-modal')">&times;</div>
+            </div>
+            <div class="terminal-body">
+                <div class="terminal-logo-area">
+                    <div class="terminal-brand"><i class="fa-brands fa-tiktok" style="color:#00d2ff;"></i> TIKTOK DL ADVANCED</div>
+                    <div class="terminal-subtitle">// PREVIEW, NO-WM, WM & MP3 AUDIO</div>
+                </div>
+                <div class="form-box">
+                    <input type="text" id="tt-url" class="hm-input-field" placeholder="Paste TikTok Video Link here...">
+                    <button class="btn-terminal" onclick="fetchTikTokData()"><i class="fa-solid fa-magnifying-glass"></i> FETCH TIKTOK MEDIA</button>
+                </div>
+                <div id="tt-loader" style="display:none; text-align:center; padding: 15px; color:#ff7b00; font-family:monospace; font-size:12px;"><i class="fa-solid fa-spinner fa-spin"></i> ANALYZING TIKTOK LINK...</div>
+                
+                <!-- TikTok Preview Card & Download Buttons -->
+                <div id="tt-results" class="result-box"></div>
+                
+                <div class="terminal-footer">powered by <span>hassan toolkit</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MERGED TOOL MODAL: GIT & YT INFO FETCHER -->
+    <div id="hassanmods-modal" class="modal">
+        <div class="terminal-window">
+            <div class="terminal-topbar">
+                <div class="terminal-dots"><div class="dot dot-red"></div><div class="dot dot-yellow"></div><div class="dot dot-green"></div></div>
+                <div class="terminal-path">~/hassan-toolkit/git-yt-fetcher</div>
+                <div class="terminal-close" onclick="closeModal('hassanmods-modal')">&times;</div>
+            </div>
+            <div class="terminal-body">
+                
+                <!-- FETCHER HEADER -->
+                <div class="hassanmods-header-box">
+                    <div class="hassanmods-title"><span class="white-txt">GIT & YT</span> <span class="red-txt">FETCHER</span></div>
+                    <a href="https://wa.me/923294675242" target="_blank" class="hassanmods-dev-link"><i class="fa-brands fa-whatsapp"></i> Dev: +92 329 4675242</a>
+                </div>
+
+                <!-- TABS SWITCHER -->
+                <div class="hassanmods-tabs">
+                    <button class="hassanmods-tab-btn active" id="hm-btn-gh" onclick="switchHassanTab('gh')">
+                        <i class="fa-brands fa-github"></i> GitHub Analyzer
+                    </button>
+                    <button class="hassanmods-tab-btn" id="hm-btn-yt" onclick="switchHassanTab('yt')">
+                        <i class="fa-brands fa-youtube"></i> YT Info Fetcher
+                    </button>
+                </div>
+
+                <!-- TAB 1: GITHUB ANALYZER -->
+                <div id="hm-tab-gh" class="hm-tab-section active">
+                    <input type="text" id="hm-gh-username" class="hm-input-field" placeholder="GitHub Username (e.g. torvalds)">
+                    <input type="text" id="hm-gh-token" class="hm-input-field" placeholder="Personal Access Token (Optional)">
+                    <button class="btn-terminal" style="background: linear-gradient(90deg, #27c93f, #11998e);" onclick="fetchHassanGitHub()"><i class="fa-solid fa-magnifying-glass"></i> Analyze</button>
+
+                    <div id="hm-gh-loader" style="display:none; text-align:center; padding:15px; color:#27c93f; font-size:12px;"><i class="fa-solid fa-spinner fa-spin"></i> FETCHING GITHUB DATA...</div>
+                    <div id="hm-gh-results" style="margin-top: 15px;"></div>
+                </div>
+
+                <!-- TAB 2: YOUTUBE INFO & INLINE PLAY -->
+                <div id="hm-tab-yt" class="hm-tab-section">
+                    <input type="text" id="hm-yt-url" class="hm-input-field" placeholder="Paste YouTube Video Link...">
+                    <button class="btn-terminal" style="background: linear-gradient(90deg, #ff4757, #ff0055);" onclick="fetchHassanYT()"><i class="fa-solid fa-magnifying-glass"></i> Fetch Info</button>
+
+                    <div id="hm-yt-loader" style="display:none; text-align:center; padding:15px; color:#ff4757; font-size:12px;"><i class="fa-solid fa-spinner fa-spin"></i> FETCHING VIDEO DATA...</div>
+                    
+                    <!-- Inline Video Player Placeholder -->
+                    <div id="hm-inline-video-box" style="display:none; margin-top: 15px;"></div>
+                    
+                    <div id="hm-yt-results" style="margin-top: 15px;"></div>
+                </div>
+
+                <div class="terminal-footer">powered by <span>hassan toolkit</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Modal -->
+    <div id="faq-modal" class="modal">
+        <div class="terminal-window">
+            <div class="terminal-topbar">
+                <div class="terminal-dots"><div class="dot dot-red"></div><div class="dot dot-yellow"></div><div class="dot dot-green"></div></div>
+                <div class="terminal-path">~/hassan-toolkit/faq-help</div>
+                <div class="terminal-close" onclick="closeModal('faq-modal')">&times;</div>
+            </div>
+            <div class="terminal-body">
+                <div class="terminal-logo-area">
+                    <div class="terminal-brand"><i class="fa-solid fa-circle-question" style="color:var(--accent-orange);"></i> FREQUENTLY ASKED QUESTIONS</div>
+                    <div class="terminal-subtitle">// HELP & SUPPORT CENTER</div>
+                </div>
+                <div class="faq-accordion">
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFaq(this)">
+                            <span>What is Hassan Toolkit?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">Hassan Toolkit is a all-in-one developer and creator toolkit providing premium utilities, video downloaders, AI master prompts, editing assets, and custom WhatsApp bots.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFaq(this)">
+                            <span>Are all tools free to use?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">Yes, 100% free! All resources, downloaders, and prompts are curated and maintained by Hassan FF for the community without any paywall.</div>
+                    </div>
+                </div>
+                <div class="terminal-footer">powered by <span>hassan toolkit</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Modal -->
+    <div id="about-modal" class="modal">
+        <div class="terminal-window">
+            <div class="terminal-topbar">
+                <div class="terminal-dots"><div class="dot dot-red"></div><div class="dot dot-yellow"></div><div class="dot dot-green"></div></div>
+                <div class="terminal-path">~/hassan-toolkit/about-us</div>
+                <div class="terminal-close" onclick="closeModal('about-modal')">&times;</div>
+            </div>
+            <div class="terminal-body">
+                <div class="terminal-logo-area">
+                    <div class="terminal-brand"><i class="fa-solid fa-circle-info" style="color:#00e6a8;"></i> ABOUT HASSAN TOOLKIT</div>
+                    <div class="terminal-subtitle">// OFFICIAL DEVELOPER BRIEF</div>
+                </div>
+                <div style="font-size: 11px; line-height: 1.8; color: #ccc; background: rgba(255,255,255,0.03); padding: 15px; border-radius: 10px; border: 1px solid var(--card-border); text-align: justify;">
+                    <p style="margin-bottom: 12px;">Welcome to <strong style="color:var(--accent-orange);">HASSAN TOOLKIT</strong> — the ultimate digital suite specifically engineered for developers, video editors, content creators, and digital enthusiasts.</p>
+                </div>
+                <div class="terminal-footer">powered by <span>hassan toolkit</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+       JAVASCRIPT LOGIC
+       ========================================== -->
+    <script src="script.js" defer></script>
+    <script src="pwa.js" defer></script>
+
+</body>
+</html>
