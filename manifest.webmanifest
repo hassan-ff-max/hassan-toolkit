@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "HASSAN TOOLKIT - PRO DEVELOPER SUITE",
+  "short_name": "HASSAN TOOLKIT",
+  "description": "Pro tools for developers and creators.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#05070c",
+  "theme_color": "#05070c",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
